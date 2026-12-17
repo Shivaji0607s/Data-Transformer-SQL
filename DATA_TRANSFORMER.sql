@@ -1,4 +1,4 @@
--- CREATE Data_Transformer DATABSE
+-- CREATE Data_Transformer DATABASE
 CREATE DATABASE Data_Transformer;
 
 -- USE DATABSE Data_Transformer
